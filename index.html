@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clau Thumb</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* VOICE  quiet product page; flat, simple, readable
+   IDEA   liquid glass panes floating over a blurred, slowly drifting backdrop made from the thumbnails
+   PICTURE the thumbnail in a glass frame, cycling through real filter results; then a before/after wipe
+   COLOUR fixed night palette: ink #0b0a12, white glass, warm accent #ff8a4c from the panel
+   TYPE   Pretendard Variable 800 titles + 400 body
+   LAYOUT centred hero over a wide glass stage; sections are single glass panes; phone stacks */
+:root{color-scheme:dark;--bg:#0c0c0e;--ink:#f5f5f6;--mut:#cfd0d4;--acc:#ff8a4c;--g1:rgba(22,22,25,.78);--g2:rgba(32,32,36,.8);--edge:rgba(255,255,255,.11);--r:10px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.03em;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,16px)}
+.glass{position:relative;background:#141417;border:1px solid #26262b;border-radius:var(--r)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:8px;border:1px solid rgba(255,255,255,.3);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;color:#fff;overflow:hidden;transition:background .25s}
+.btn.dl{background:#f07a3e;border-color:#f07a3e}
+.btn.dl:hover{background:#e06a2e}
+.btn.soft{background:#1c1c20;border-color:#2e2e34}
+.btn.soft:hover{background:#25252a}
+.btn:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.rv{opacity:0;transform:translateY(22px) scale(.985);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head><body>
+
+
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(12,12,14,.94);border-bottom:1px solid #222226}
+nav .bar{display:flex;align-items:center;gap:18px;max-width:1160px;margin:0 auto;padding:10px max(4vw,16px);border:0;background:none;border-radius:0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;margin-right:auto;position:relative}
+.mark{width:28px;height:28px;border-radius:6px;background:#f07a3e;display:grid;place-items:center}
+nav .links{display:flex;gap:22px;font-size:15px;font-weight:600;position:relative}
+nav .links a{text-decoration:none;color:var(--mut);transition:color .3s}nav .links a:hover{color:#fff}
+.lang{position:relative;display:flex;padding:3px;border-radius:8px;background:#1a1a1e;border:1px solid #26262b}
+.lang button{position:relative;z-index:1;min-width:40px;min-height:34px;border:0;background:none;color:var(--mut);font:700 13px inherit;font-family:inherit;border-radius:6px;cursor:pointer;transition:color .3s}
+.lang button[aria-pressed=true]{color:#fff}
+.lang button{color:#c4c5ca}
+.lang i{position:absolute;top:3px;bottom:3px;left:3px;width:40px;border-radius:6px;background:#33333a;transition:transform .45s cubic-bezier(.3,1.4,.4,1)}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:760px){nav .links{display:none}}
+@media(max-width:420px){nav .btn{display:none}}
+</style>
+<nav><div class="bar glass">
+ <a class="logo" href="#top"><span class="mark"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M14 4.5A6.5 6.5 0 1 0 14 13.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="14.2" cy="9" r="1.8" fill="#fff"/></svg></span>Clau Thumb</a>
+ <div class="links"><a href="#filters" data-t="navF"></a><a href="#tabs" data-t="navT"></a><a href="#install" data-t="navI"></a><a href="#faq" data-t="navQ"></a></div>
+ <div class="lang" role="group" aria-label="Language"><i></i><button data-l="ko">KO</button><button data-l="en">EN</button><button data-l="ru">RU</button></div>
+ <button class="btn dl" data-dl data-t="dlShort"></button>
+</div></nav>
+
+<style>
+.hero{padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(40px,6vw,80px);text-align:center}
+.hero h1{font-size:clamp(40px,6.4vw,78px);font-weight:800;max-width:14ch;margin:0 auto;color:#fff}
+.hero .sub{color:#e2e3e6;font-size:clamp(17px,1.7vw,20px);max-width:46ch;margin:22px auto 0}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.meta{margin-top:14px;font-size:14px;color:var(--mut)}
+.man{color:var(--ink);text-underline-offset:3px}
+.stage{margin-top:clamp(40px,6vw,72px);padding:clamp(8px,1vw,12px)}
+.frame{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 1.4s ease,transform 6s ease}
+.frame img.on{opacity:1;transform:scale(1)}
+.pill{position:absolute;left:16px;bottom:16px;padding:7px 12px;border-radius:6px;font-size:14px;font-weight:700;background:rgba(10,10,12,.85);border:1px solid #33333a;transition:opacity .4s}
+</style>
+<header class="hero wrap" id="top">
+ <h1 class="rv" data-t="h1"></h1>
+ <p class="sub rv" data-t="sub"></p>
+ <div class="row rv"><button class="btn dl" data-dl><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v10M4.5 7.5 9 12l4.5-4.5M3 16h12"/></svg><span data-t="dl"></span></button><a class="btn soft" href="#install" data-t="how"></a></div>
+ <p class="meta rv"><span data-t="meta"></span> · <a href="#" class="man" data-man data-t="manual"></a></p>
+ <div class="stage glass rv"><div class="frame" id="hero"></div></div>
+</header>
+
+<style>
+.sec{padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
+.sec h2{font-size:clamp(28px,3.8vw,44px);font-weight:800}
+.sec .lead{color:var(--mut);margin-top:12px;max-width:56ch;font-size:18px}
+.pane{padding:clamp(18px,3vw,36px);margin-top:28px}
+.wipe{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;touch-action:none;cursor:ew-resize;user-select:none}
+.wipe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:opacity .5s}
+.wipe .before{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.wipe .line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#f5f5f6}
+.knob{position:absolute;top:50%;left:var(--x,50%);width:40px;height:52px;margin:-26px 0 0 -20px;border-radius:6px;display:grid;place-items:center;background:#f5f5f6;border:0;transition:transform .3s}
+.wipe:active .knob{transform:scale(.92)}
+.wipe .tag{position:absolute;top:14px;bottom:auto;max-width:46%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.wipe .tag{font-size:11.5px;padding:5px 10px;top:10px}}
+.wipe .tag.l{left:14px}.wipe .tag.r{left:auto;right:14px}
+.val{margin-top:14px;font-size:15px;color:#f0f0f2;font-weight:600;font-variant-numeric:tabular-nums;min-height:1.6em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{min-height:42px;padding:0 14px;border-radius:6px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer;transition:background .35s,border-color .35s,transform .3s}
+.chips button:hover{background:#202025}
+.chips button[aria-pressed=true]{background:rgba(255,255,255,.9);color:#15121f;border-color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.stat{padding:18px 20px}
+.stat b{display:block;font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1}
+.stat span{font-size:15px;color:var(--mut)}
+.note{margin-top:14px;font-size:14.5px;color:var(--mut)}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec wrap" id="filters">
+ <h2 class="rv" data-t="fH"></h2><p class="lead rv" data-t="fL"></p>
+ <div class="pane glass rv">
+  <div class="wipe" id="wipe" style="--x:50%" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+   <img id="wA" src="img/fx_bloom.jpg" alt=""><img class="before" id="wB" src="img/src_a.jpg" alt="">
+   <span class="pill tag l" data-t="orig"></span><span class="pill tag r" id="wT"></span>
+   <span class="line"></span><span class="knob"><svg width="22" height="22" viewBox="0 0 22 22" fill="#111"><path d="M8 5 2 11l6 6zM14 5l6 6-6 6z"/></svg></span>
+  </div>
+  <p class="val" id="wV"></p>
+  <div class="chips" id="chips"></div>
+  <p class="note" data-t="fN"></p>
+ </div>
+ <div class="stats">
+  <div class="stat glass rv"><b>62</b><span data-t="s1"></span></div><div class="stat glass rv"><b>9</b><span data-t="s2"></span></div>
+  <div class="stat glass rv"><b>8</b><span data-t="s3"></span></div><div class="stat glass rv"><b>3</b><span data-t="s4"></span></div>
+ </div>
+</section>
+
+<style>
+.tour{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(18px,3vw,40px);align-items:center}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tl button{text-align:left;padding:16px 18px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--ink);font:inherit;cursor:pointer;transition:background .35s,border-color .35s,transform .35s}
+.tl button:hover{background:#1b1b1f}
+.tl button[aria-selected=true]{background:#202025;border-color:#f07a3e}
+.tl b{display:block;font-size:17px}
+.tl span{font-size:15px;color:var(--mut)}
+.shot{padding:6px}
+.shot img{display:block;width:100%;aspect-ratio:470/1000;object-fit:cover;object-position:top;border-radius:6px;transition:opacity .35s}
+@media(max-width:820px){.tour{grid-template-columns:1fr}.shot{max-width:360px;margin:0 auto;order:-1}}
+@media(max-width:440px){.tl{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="tabs">
+ <h2 class="rv" data-t="tH"></h2><p class="lead rv" data-t="tL"></p>
+ <div class="pane glass rv"><div class="tour"><div class="tl" id="tl" role="tablist"></div><div class="shot glass"><img id="tS" src="img/tab_filter_ko.webp" alt=""></div></div></div>
+</section>
+
+<style>
+.pv{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
+.pv img{width:100%;display:block;border-radius:6px}
+@media(max-width:820px){.pv{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="preview">
+ <div class="pane glass rv pv"><img id="pvI" src="img/preview_win_ko.webp" alt="Clau Preview" loading="lazy"><div><h2 data-t="pH"></h2><p class="lead" data-t="pL"></p></div></div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.step{padding:24px}
+.step .n{width:34px;height:34px;border-radius:6px;display:grid;place-items:center;font-weight:800;background:#f07a3e;color:#fff;margin-bottom:16px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:var(--mut);font-size:16px}
+.path{display:flex;gap:8px;align-items:center;margin-top:14px;padding:8px 8px 8px 12px;border-radius:6px;background:rgba(0,0,0,.4);font:13.5px/1.45 ui-monospace,Consolas,monospace}
+.path code{flex:1;overflow-wrap:anywhere}
+.path button{flex:none;min-height:34px;padding:0 12px;border-radius:6px;border:1px solid #33333a;background:#202025;color:#fff;font:600 12.5px inherit;font-family:inherit;cursor:pointer}
+.req{margin-top:16px;font-size:15px;color:var(--mut)}
+#install .path{max-width:560px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="install">
+ <h2 class="rv" data-t="iH"></h2>
+ <div class="steps">
+  <div class="step glass rv"><div class="n">1</div><h3 data-t="i1h"></h3><p data-t="i1p"></p></div>
+  <div class="step glass rv"><div class="n">2</div><h3 data-t="i2h"></h3><p data-t="i2p"></p></div>
+  <div class="step glass rv"><div class="n">3</div><h3 data-t="i3h"></h3><p data-t="i3p"></p></div>
+ </div>
+ <p class="req rv" data-t="req"></p>
+ <div class="path rv"><code id="path">%APPDATA%\Adobe\CEP\extensions\ClauThumb</code><button data-copy data-t="copy"></button></div>
+</section>
+
+<style>
+.faq{padding:8px clamp(18px,3vw,32px)}
+details{border-bottom:1px solid #26262b}
+details:last-child{border:0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:12px;height:12px;margin-top:6px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);transition:transform .4s}
+details[open] summary::after{transform:rotate(225deg)}
+details .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+details[open] .a{grid-template-rows:1fr}
+details .a p{overflow:hidden;color:var(--mut);padding-bottom:0;font-size:16.5px}
+details[open] .a p{padding-bottom:20px}
+footer{padding-top:40px;padding-bottom:56px;color:var(--mut);font-size:14px;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);padding:12px 20px;font-size:14.5px;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;z-index:30;max-width:min(92vw,520px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<section class="sec wrap" id="faq">
+ <h2 class="rv" data-t="qH"></h2>
+ <div class="pane glass faq rv" id="faqBox"></div>
+</section>
+<footer class="wrap">Clau Thumb 1.1.0 · Photoshop CEP panel</footer>
+<div class="toast glass" id="toast" role="status"></div>
+
+<script>
+{
+const T={
+ko:{navF:"필터",navT:"기능",navI:"설치",navQ:"질문",dlShort:"내려받기",h1:"썸네일 작업을, 패널 하나로",sub:"필터 62종, 글로우, 에셋, 빛 오버레이. 패널에서 먼저 보고 한 번에 적용해요.",dl:"Windows 설치 프로그램 받기",how:"설치 방법",meta:"v1.1.0 · Windows 10/11 · Photoshop CC 2015 이상",manual:"수동 설치용 zip",
+ fH:"깜빡임 없는 필터 미리보기",fL:"계산은 패널 안에서 해요. 작업창은 '적용'을 누를 때만 바뀌어요.",orig:"원본",fN:"실제 썸네일에 평소 쓰는 정도의 수치로 적용한 예시예요. 필터 갤러리 계열은 포토샵 원본과 모양이 조금 다를 수 있어요.",
+ s1:"필터",s2:"빛·질감 오버레이",s3:"작업 탭",s4:"언어 (한·영·러)",tH:"작업 순서대로 8개 탭",tL:"탭을 고르면 실제 패널 화면이 보여요.",
+ pH:"캔버스 옆 큰 미리보기",pL:"Clau Preview 창을 캔버스 위에 띄워 두고, 가운데 선을 끌어 원본과 결과를 비교해요. 창 크기에 맞춰 해상도가 올라가요.",
+ iH:"설치는 세 단계",i1h:"설치 프로그램 실행",i1p:"받은 ClauThumb-Setup-1.1.0.exe를 실행해요. “Windows의 PC 보호” 창이 뜨면 “추가 정보 > 실행”을 눌러요.",i2h:"포토샵 버전 자동 확인",i2p:"설치된 포토샵을 찾아서 그 버전에 맞는 CEP 설정만 켜고 패널을 설치해요. 관리자 권한은 필요 없어요.",i3h:"포토샵에서 열기",i3p:"창 > 확장 프로그램(레거시) > Clau Thumb. 큰 미리보기는 Clau Preview예요. 지우려면 Windows 설정 > 앱에서 제거해요.",
+ copy:"복사",copied:"복사됨",req:"직접 설치하려면 수동 설치용 zip을 받아 아래 폴더에 복사하세요. macOS는 그 zip의 install_mac.command로 설치해요 (충분히 시험 안 함).",qH:"자주 묻는 질문",
+ faq:[["메뉴에 Clau Thumb이 안 보여요","포토샵을 완전히 껐다 켜 주세요. 그래도 없으면 설치 프로그램을 한 번 더 실행하세요. 포토샵을 새 버전으로 바꾼 뒤에도 다시 실행하면 돼요."],["포토샵 필터와 결과가 똑같나요?","깜빡임 없이 바로 보여 주려고 패널 안에서 비슷하게 계산해요. 이름과 조절 항목은 같지만 모양은 조금 달라요."],["작업 중인 그림이 밖으로 전송되나요?","아니요. 미리보기 그림은 컴퓨터의 임시 폴더에만 저장되고, 계산도 모두 패널 안에서 해요."],["되돌릴 수 있나요?","필터 적용, 오버레이, 흩뿌리기, 액자는 각각 작업 내역 한 칸이라 Ctrl+Z 한 번이면 돼요."]],
+ fx:["블룸 + 색수차","유리 깨짐","필름 그레인 + 비네트","페인트 바르기","슬라이스 글리치 + 스캔라인","한 색만 남기기","컬러 하프톤","라이트 릭 + 반짝이 + 먼지","가장자리 광선","아스키 아트"],
+ fv:["기준 밝기 185 · 번짐 40px · 세기 55% / 색수차 4px","방사 균열 12 · 고리 5 · 조각 밀림 3px · 균열 진하기 55%","그레인 22 · 비네트 35%","브러시 6 · 선명도 8 · 불투명도 65%","조각 8개 · 최대 밀림 30px / 줄 간격 4px · 어둡기 14%","남길 색상 300° · 범위 45°","점 5px · 불투명도 42%","오버레이 3장을 스크린으로 겹침","가장자리 폭 1 · 밝기 5 · 스크린 60%","가로 200자 · 바탕은 원본 어둡게 35%"],
+ tabs:[["캔버스","새 문서 크기와 안전 영역 가이드"],["배경","흐림·조리개·색 조정을 블록으로"],["글자","폰트 추천, 문자 설정, 제목 맞춤"],["에셋","에셋 폴더, 흩뿌리기, 빛 오버레이"],["조정","곡선 그래프와 조정 레이어 편집"],["필터","62종, 효과 쌓기, 100% 확대"],["글로우","3·5·8 레이어 글로우와 조합 저장"],["도구","정리, 강조색, 색약 시점, 타이머"]],
+ tNo:"이 화면에서는 내려받기가 안 돼요. claude.ai에서 페이지를 열어 주세요.",tOk:"받은 ClauThumb-Setup-1.1.0.exe를 실행하세요.",tCancel:"내려받기를 취소했어요.",tWait:"잠시 뒤 다시 눌러 주세요.",tApp:"이 앱에서는 저장할 수 없어요. 컴퓨터 브라우저에서 열어 주세요.",tFail:"내려받기에 실패했어요. 잠시 뒤 다시 시도해 주세요.",tCopyNo:"복사가 막혀 있어요. 경로를 직접 선택해 주세요."},
+en:{navF:"Filters",navT:"Features",navI:"Install",navQ:"FAQ",dlShort:"Download",h1:"Thumbnail work, in one panel",sub:"62 filters, glow, assets and light overlays. Preview inside the panel, then apply in one go.",dl:"Get the Windows installer",how:"How to install",meta:"v1.1.0 · Windows 10/11 · Photoshop CC 2015+",manual:"manual-install zip",
+ fH:"Filter previews without flicker",fL:"Everything is computed in the panel. Your document only changes when you press Apply.",orig:"Original",fN:"Examples are real thumbnails with everyday settings. Filter Gallery effects may look slightly different from Photoshop's originals.",
+ s1:"filters",s2:"light & texture overlays",s3:"work tabs",s4:"languages (KO · EN · RU)",tH:"Eight tabs, in working order",tL:"Pick a tab to see the real panel.",
+ pH:"A large preview beside the canvas",pL:"Float the Clau Preview window over your canvas and drag the divider to compare before and after. Resolution follows the window size.",
+ iH:"Install in three steps",i1h:"Run the installer",i1p:"Run the downloaded ClauThumb-Setup-1.1.0.exe. If Windows SmartScreen appears, choose More info > Run anyway.",i2h:"Photoshop is detected",i2p:"It finds your Photoshop versions, enables only the matching CEP settings and installs the panel. No admin rights needed.",i3h:"Open in Photoshop",i3p:"Window > Extensions (Legacy) > Clau Thumb. The large preview is Clau Preview. Uninstall from Windows Settings > Apps.",
+ copy:"Copy",copied:"Copied",req:"To install by hand, get the manual-install zip and copy it to the folder below. macOS uses install_mac.command from that zip (not fully tested).",qH:"Questions",
+ faq:[["Clau Thumb isn't in the menu","Fully restart Photoshop. If it's still missing, run the installer again. Do the same after upgrading Photoshop."],["Do results match Photoshop's filters?","They're computed in the panel so they show instantly without flicker. Names and controls match, the look differs a little."],["Is my artwork uploaded anywhere?","No. Preview images stay in a temp folder on your computer and all computing happens in the panel."],["Can I undo?","Filters, overlays, scatter and frames are each one history step, so one Ctrl+Z undoes them."]],
+ fx:["Bloom + chromatic aberration","Shattered glass","Film grain + vignette","Paint daubs","Slice glitch + scanlines","Keep one color","Color halftone","Light leak + sparkles + dust","Glowing edges","ASCII art"],
+ fv:["Threshold 185 · bloom 40px · strength 55% / aberration 4px","12 radial cracks · 5 rings · shard shift 3px · cracks 55%","Grain 22 · vignette 35%","Brush 6 · sharpness 8 · opacity 65%","8 slices · max shift 30px / lines 4px · dark 14%","Hue 300° · range 45°","Dots 5px · opacity 42%","Three overlays in Screen mode","Edge width 1 · brightness 5 · Screen 60%","200 columns · background darkened 35%"],
+ tabs:[["Canvas","Document sizes and safe-area guides"],["Background","Blur, iris and color as stackable blocks"],["Text","Font picks, character settings, title fit"],["Assets","Asset folders, scatter, light overlays"],["Adjust","Curves graph and adjustment layers"],["Filters","62 filters, stacking, 100% zoom"],["Glow","3·5·8-layer glow and saved combos"],["Tools","Cleanup, accent colors, CVD view, timer"]],
+ tNo:"Downloads don't work in this view. Open the page on claude.ai.",tOk:"Run the downloaded ClauThumb-Setup-1.1.0.exe.",tCancel:"Download cancelled.",tWait:"Please try again in a moment.",tApp:"This app can't save files. Open the page in a desktop browser.",tFail:"The download failed. Please try again.",tCopyNo:"Copy is blocked. Select the path manually."},
+ru:{navF:"Фильтры",navT:"Функции",navI:"Установка",navQ:"Вопросы",dlShort:"Скачать",h1:"Миниатюры — в одной панели",sub:"62 фильтра, свечение, ассеты и световые наложения. Смотрите в панели и применяйте одним нажатием.",dl:"Скачать установщик для Windows",how:"Как установить",meta:"v1.1.0 · Windows 10/11 · Photoshop CC 2015+",manual:"zip для ручной установки",
+ fH:"Просмотр фильтров без мерцания",fL:"Всё считается в панели. Документ меняется только при нажатии «Применить».",orig:"Оригинал",fN:"Примеры — настоящие миниатюры с обычными настройками. Фильтры галереи могут немного отличаться от оригиналов Photoshop.",
+ s1:"фильтра",s2:"наложений света и текстуры",s3:"рабочих вкладок",s4:"языка (KO · EN · RU)",tH:"Восемь вкладок по порядку работы",tL:"Выберите вкладку, чтобы увидеть панель.",
+ pH:"Большой просмотр рядом с холстом",pL:"Разместите окно Clau Preview над холстом и сравнивайте «до» и «после», перетаскивая линию. Разрешение подстраивается под окно.",
+ iH:"Установка в три шага",i1h:"Запустите установщик",i1p:"Запустите скачанный ClauThumb-Setup-1.1.0.exe. Если появится SmartScreen, выберите «Подробнее > Выполнить в любом случае».",i2h:"Photoshop определяется сам",i2p:"Установщик находит ваши версии Photoshop, включает только нужные настройки CEP и ставит панель. Права администратора не нужны.",i3h:"Откройте в Photoshop",i3p:"Окно > Расширения (прежние) > Clau Thumb. Большой просмотр — Clau Preview. Удаление — Параметры Windows > Приложения.",
+ copy:"Копировать",copied:"Скопировано",req:"Для ручной установки скачайте zip и скопируйте в папку ниже. На macOS используйте install_mac.command из этого zip (не полностью проверено).",qH:"Вопросы",
+ faq:[["Clau Thumb нет в меню","Полностью перезапустите Photoshop. Если не помогло, снова запустите установщик. То же — после обновления Photoshop."],["Совпадают ли результаты с фильтрами Photoshop?","Они считаются в панели, чтобы показываться сразу и без мерцания. Названия и настройки те же, вид немного отличается."],["Отправляется ли моя работа куда-либо?","Нет. Изображения просмотра хранятся во временной папке на компьютере, все расчёты идут в панели."],["Можно ли отменить?","Фильтры, наложения, разброс и рамки — по одному шагу истории, отменяются одним Ctrl+Z."]],
+ fx:["Свечение + аберрация","Разбитое стекло","Зерно + виньетка","Масляная живопись","Глитч-полосы + строки","Оставить один цвет","Цветной полутон","Засветка + блёстки + пыль","Свечение краёв","ASCII-арт"],
+ fv:["Порог 185 · свечение 40px · сила 55% / аберрация 4px","12 радиальных трещин · 5 колец · сдвиг 3px · трещины 55%","Зерно 22 · виньетка 35%","Кисть 6 · резкость 8 · непрозрачность 65%","8 полос · сдвиг до 30px / строки 4px · 14%","Оттенок 300° · диапазон 45°","Точки 5px · непрозрачность 42%","Три наложения в режиме «Экран»","Ширина краёв 1 · яркость 5 · «Экран» 60%","200 символов · фон затемнён на 35%"],
+ tabs:[["Холст","Размеры документа и безопасные зоны"],["Фон","Размытие, диафрагма и цвет блоками"],["Текст","Подбор шрифта, символ, подгонка"],["Ассеты","Папки ассетов, разброс, наложения"],["Коррекция","Кривые и корректирующие слои"],["Фильтры","62 фильтра, стопка, масштаб 100%"],["Свечение","Свечение 3·5·8 слоёв и наборы"],["Инструменты","Очистка, акценты, вид при дальтонизме, таймер"]],
+ tNo:"В этом окне скачивание недоступно. Откройте страницу на claude.ai.",tOk:"Запустите скачанный ClauThumb-Setup-1.1.0.exe.",tCancel:"Скачивание отменено.",tWait:"Попробуйте ещё раз чуть позже.",tApp:"Это приложение не может сохранять файлы. Откройте страницу в браузере на компьютере.",tFail:"Не удалось скачать. Попробуйте ещё раз.",tCopyNo:"Копирование заблокировано. Выделите путь вручную."}};
+const FX=[["fx_bloom","a"],["fx_shatter","a"],["fx_grain","a"],["fx_paint","a"],["fx_slice","b"],["fx_selcolor","b"],["fx_halftone","b"],["fx_overlay","c"],["fx_edges","c"],["fx_ascii","c"]];
+const TABS=["canvas","bg","font","asset","adj","filter","glow","tool"];
+const $=s=>document.querySelector(s);
+let L="ko",fi=0,ti=5;
+try{L=localStorage.getItem("clau_site_lang")||"";}catch(e){}
+if(!T[L])L=(navigator.language||"ko").slice(0,2);if(!T[L])L="en";
+const toast=k=>{const t=$("#toast");t.textContent=T[L][k];t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),3600);};
+
+/* 언어 */
+function render(){
+ const D=T[L];document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=D[e.dataset.t];if(typeof v==="string")e.textContent=v;});
+ document.querySelectorAll(".lang button").forEach((b,i)=>{const on=b.dataset.l===L;b.setAttribute("aria-pressed",on);if(on)$(".lang i").style.transform=`translateX(${i*40}px)`;});
+ $("#chips").innerHTML="";D.fx.forEach((n,i)=>{const b=document.createElement("button");b.type="button";b.textContent=n;b.setAttribute("aria-pressed",i===fi);b.onclick=()=>pickFx(i);$("#chips").appendChild(b);});
+ $("#tl").innerHTML="";D.tabs.forEach((t,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===ti);
+  const h=document.createElement("b"),s=document.createElement("span");h.textContent=t[0];s.textContent=t[1];b.append(h,s);b.onclick=()=>pickTab(i);$("#tl").appendChild(b);});
+ $("#faqBox").innerHTML="";D.faq.forEach((q,i)=>{const d=document.createElement("details");if(!i)d.open=true;const s=document.createElement("summary"),a=document.createElement("div"),p=document.createElement("p");
+  s.textContent=q[0];p.textContent=q[1];a.className="a";a.appendChild(p);d.append(s,a);$("#faqBox").appendChild(d);});
+ $("#wT").textContent=D.fx[fi];$("#wV").textContent=D.fv[fi];$("#tS").src=`img/tab_${TABS[ti]}_${L}.webp`;$("#tS").alt=D.tabs[ti][0];$("#pvI").src=`img/preview_win_${L}.webp`;heroTag();preload();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("clau_site_lang",L);}catch(e){}render();}));
+
+/* 필터 비교 */
+function pickFx(i){fi=i;const f=FX[i],a=$("#wA"),b=$("#wB");a.style.opacity=.25;
+ const im=new Image();im.onload=()=>{a.src=im.src;b.src=`img/src_${f[1]}.jpg`;a.style.opacity=1;};im.src=`img/${f[0]}.jpg`;
+ document.querySelectorAll("#chips button").forEach((x,j)=>x.setAttribute("aria-pressed",j===i));$("#wT").textContent=T[L].fx[i];$("#wV").textContent=T[L].fv[i];}
+const wipe=$("#wipe");let drag=false,auto=true;
+const setX=p=>{p=Math.max(0,Math.min(100,p));wipe.style.setProperty("--x",p+"%");wipe.setAttribute("aria-valuenow",Math.round(p));};
+const mv=e=>{const r=wipe.getBoundingClientRect();setX((e.clientX-r.left)/r.width*100);};
+wipe.addEventListener("pointerdown",e=>{drag=true;auto=false;wipe.setPointerCapture(e.pointerId);mv(e);});
+wipe.addEventListener("pointermove",e=>{if(drag)mv(e);});
+wipe.addEventListener("pointerup",()=>{drag=false;});
+wipe.addEventListener("keydown",e=>{auto=false;const v=+wipe.getAttribute("aria-valuenow");if(e.key==="ArrowLeft"){setX(v-5);e.preventDefault();}if(e.key==="ArrowRight"){setX(v+5);e.preventDefault();}});
+const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+// 처음 보일 때 선이 한 번 부드럽게 왔다 갔다 하며 비교를 보여 줌
+new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting||calm)return;o.disconnect();const t0=performance.now();
+ (function f(t){if(!auto)return;const k=(t-t0)/2400;if(k>1){setX(50);return;}setX(50+28*Math.sin(k*Math.PI*2)*(1-k));requestAnimationFrame(f);})(t0);}).observe(wipe);
+
+/* 탭 */
+function pickTab(i){ti=i;const im=$("#tS");im.style.opacity=0;setTimeout(()=>{im.src=`img/tab_${TABS[i]}_${L}.webp`;im.alt=T[L].tabs[i][0];},180);im.onload=()=>{im.style.opacity=1;};
+ document.querySelectorAll("#tl button").forEach((b,j)=>b.setAttribute("aria-selected",j===i));}
+const preload=()=>TABS.forEach(t=>{const im=new Image();im.src=`img/tab_${t}_${L}.webp`;});
+
+/* hero */
+const HS=[["src_a",-1],["fx_bloom",0],["fx_shatter",1],["fx_grain",2],["fx_paint",3]];let hi=0;
+$("#hero").innerHTML=HS.map((h,i)=>`<img src="img/${h[0]}.jpg" alt="" class="${i?"":"on"}">`).join("")+`<span class="pill" id="hT"></span>`;
+function heroTag(){const k=HS[hi][1];$("#hT").textContent=k<0?T[L].orig:T[L].fx[k];}
+if(!calm)setInterval(()=>{const im=$("#hero").querySelectorAll("img");im[hi].classList.remove("on");hi=(hi+1)%HS.length;im[hi].classList.add("on");heroTag();},3600);
+
+/* 나타나기 */
+const io=new IntersectionObserver(en=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);}}),{rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".rv").forEach((e,i)=>{e.style.transitionDelay=(e.closest(".stats,.steps")?(i%4)*90:0)+"ms";io.observe(e);});
+setTimeout(()=>document.querySelectorAll(".rv").forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add("in");}),60);
+
+/* 복사 */
+document.querySelector("[data-copy]").addEventListener("click",async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($("#path").textContent);b.textContent=T[L].copied;setTimeout(()=>b.textContent=T[L].copy,1600);}catch(x){toast("tCopyNo");}});
+
+/* 내려받기: 사이트에 함께 올린 파일을 바로 받음 */
+const dl=(href)=>{const a=document.createElement("a");a.href=href;a.download="";document.body.appendChild(a);a.click();a.remove();toast("tOk");};
+document.querySelectorAll("[data-dl]").forEach(b=>b.addEventListener("click",()=>dl("downloads/ClauThumb-Setup-1.1.0.exe")));
+document.querySelectorAll("[data-man]").forEach(b=>{b.href="downloads/ClauThumb-1.1.0-manual.zip";b.setAttribute("download","");});
+render();
+}
+</script>
+</body></html>
