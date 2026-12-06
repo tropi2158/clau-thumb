@@ -1,0 +1,9 @@
+{
+ "version": "1.6.0",
+ "url": "https://tropi2158.github.io/clau-thumb/",
+ "notes": {
+  "ko": "macOS 지원(베타), 썸네일 피드 보기, 새 버전 알림",
+  "en": "macOS support (beta), thumbnail feed preview, update alerts",
+  "ru": "Поддержка macOS (бета), просмотр в ленте, уведомления о версиях"
+ }
+}
