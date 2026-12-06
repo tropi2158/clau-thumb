@@ -1,9 +1,9 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "url": "https://tropi2158.github.io/clau-thumb/",
  "notes": {
-  "ko": "로고 입체화, 인물 누끼+외곽선, 글자 꾸밈·시점 모음, 가독성 검사·템플릿",
-  "en": "Logos to 3D, person cutout + outline, text decorations and camera shots, readability check and templates",
-  "ru": "Логотипы в 3D, вырезка человека с контуром, оформление текста и ракурсы, проверка читаемости и шаблоны"
+  "ko": "렌더 레이어에서 장면 다시 열기, 텍스트 레이어 연동, 그림자 바닥·배경 색 맞추기, 안쪽 테두리·변형 뽑기, 소품·3D 모델 가져오기",
+  "en": "Reopen scenes from render layers, linked text layers, shadow catcher and background color matching, inner border and variations, props and 3D model import",
+  "ru": "Повторное открытие сцены из слоя, связь с текстом, ловец теней и цвета фона, внутренняя рамка и варианты, реквизит и импорт 3D-моделей"
  }
 }
