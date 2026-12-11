@@ -1,9 +1,9 @@
 {
- "version": "1.8.0",
+ "version": "1.9.0",
  "url": "https://tropi2158.github.io/clau-thumb/",
  "notes": {
-  "ko": "렌더 레이어에서 장면 다시 열기, 텍스트 레이어 연동, 그림자 바닥·배경 색 맞추기, 안쪽 테두리·변형 뽑기, 소품·3D 모델 가져오기",
-  "en": "Reopen scenes from render layers, linked text layers, shadow catcher and background color matching, inner border and variations, props and 3D model import",
-  "ru": "Повторное открытие сцены из слоя, связь с текстом, ловец теней и цвета фона, внутренняя рамка и варианты, реквизит и импорт 3D-моделей"
+  "ko": "흑백 새 디자인(패널·Preview·3D 창), 3D 모델 노멀·금속/거칠기·AO·발광 텍스처, 압축 GLB(Draco·Meshopt) 열기, 첫 실행 렌더 설정 칸 수정",
+  "en": "New black-and-white design (panel, Preview, 3D), 3D model normal/metallic-roughness/AO/emission textures, compressed GLB (Draco, Meshopt), first-run render settings fix",
+  "ru": "Новый чёрно-белый дизайн (панель, Preview, 3D), текстуры нормалей/металличности-шероховатости/AO/свечения для 3D-моделей, сжатые GLB (Draco, Meshopt), исправление настроек рендера при первом запуске"
  }
 }
