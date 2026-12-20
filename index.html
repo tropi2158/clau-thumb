@@ -7,7 +7,7 @@ if(/^#(guide|thumb|filters|tabs|d3d|mac|faq|install)$/.test(location.hash))locat
 <meta name="description" content="PhotoGFX, 썸네일을 만드는 사진 편집 앱">
 <link rel="icon" href="img/app/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@200;300;400;500;700&display=swap" rel="stylesheet">
 
 <!-- ↓↓↓ 사이트에 나오는 글은 전부 여기 window.TEXT 안에 있습니다. 이 안의 글자만 고치면 됩니다. ↓↓↓ -->
 <script>
@@ -17,12 +17,6 @@ window.TEXT={
   desc:"PhotoGFX, 썸네일을 만드는 사진 편집 앱"
  },
  nav:{features:"기능",effects:"필터",download:"설치"},
- hero:{
-  badge:"Windows 10·11 · 썸네일 사진 편집",
-  title:"썸네일 한 장,<br><em>한 창에서</em> 끝내요",
-  desc:"레이어 편집, 글자, 필터, 3D까지 PhotoGFX 한 창에서 해요.",
-  more:"기능 보기"
- },
  features:{
   title:"썸네일에 필요한 것만",
   desc:"썸네일 만들 때 쓰는 도구를 옆 패널에 모았어요.",
@@ -92,13 +86,9 @@ p{color:var(--mut)}.small{font-size:14px;color:var(--dim)}
 .lk a:hover{color:#fff}
 .nav .btn{min-height:40px;padding:0 18px;font-size:14px;border-radius:10px}
 
-.hero{padding-top:clamp(48px,7vw,96px);padding-bottom:0;text-align:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--line2);border-radius:999px;background:#0d0d0d;font-size:13px;color:var(--mut)}
-.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
-.hero h1{margin-top:24px}
-.lede{max-width:30em;margin:20px auto 0;font-size:clamp(16px,1.5vw,19px)}
-.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
-.hero .small{margin-top:14px}
+.hero{padding-top:clamp(56px,9vw,120px);padding-bottom:0;text-align:center}
+.name{font-size:clamp(56px,10vw,124px);line-height:1;font-weight:200;letter-spacing:-.05em}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(28px,3vw,40px)}
 .stage{position:relative;margin-top:clamp(40px,6vw,72px);isolation:isolate}
 .stage::before{content:"";position:absolute;inset:-8% -5% 0;background:radial-gradient(50% 62% at 50% 24%,rgba(182,240,44,.17),transparent 72%);z-index:-1;pointer-events:none}
 .shot{overflow:hidden;border:1px solid #2b2b2b;border-radius:16px;background:#101010;box-shadow:0 34px 90px -34px #000}
@@ -155,11 +145,8 @@ details p{font-size:13px;color:var(--dim);margin:6px 0 2px}
 <main id="top">
 <section class="hero">
  <div class="w">
-  <span class="eyebrow"><i></i><span data-t="hero.badge"></span></span>
-  <h1 data-t="hero.title"></h1>
-  <p class="lede" data-t="hero.desc"></p>
-  <div class="cta"><a class="btn" data-dl></a><a class="btn ghost" href="#features" data-t="hero.more"></a></div>
-  <p class="small" data-ver></p>
+  <h1 class="name" data-name></h1>
+  <div class="cta"><a class="btn" data-dl></a></div>
  </div>
  <div class="w"><div class="stage"><figure class="shot"><img src="img/app/main.webp" width="1440" height="789" alt="썸네일을 편집하는 앱 화면"></figure></div></div>
 </section>
