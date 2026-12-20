@@ -16,24 +16,14 @@ window.TEXT={
   title:"PhotoGFX",
   desc:"PhotoGFX, 썸네일을 만드는 사진 편집 앱"
  },
- nav:{features:"기능",effects:"필터",download:"설치"},
+ nav:{download:"설치",features:"기능설명"},
  features:{
-  title:"썸네일에 필요한 것만",
-  desc:"썸네일 만들 때 쓰는 도구를 옆 패널에 모았어요.",
-  cards:[
-   {n:"01",t:"익숙한 편집 화면",d:"레이어, 마스크, 선택, 브러시, 펜이 쓰던 자리에 있어요. 단축키도 대부분 그대로예요."},
-   {n:"02",t:"썸네일 도구가 처음부터",d:"배경 효과, 글자 꾸미기, 글로우, 에셋이 옆 패널에 들어 있어요. 따로 설치할 게 없어요."},
-   {n:"03",t:"3D 글자도 바로",d:"3D 창에서 만들고 렌더해서 작업하던 문서에 넣어요."}
-  ],
+  title:"기능설명",
   rows:[
-   {t:"레이어와 도구는 그 자리에",d:"패널 위치와 단축키가 그대로예요. 쓰던 손버릇을 다시 익히지 않아도 돼요."},
-   {t:"옆 패널에서 바로 꺼내요",d:"배경 효과, 글자 꾸미기, 글로우, 에셋을 패널에서 골라 바로 얹어요."},
-   {t:"3D로 만든 글자까지",d:"3D 창에서 만든 글자를 렌더해서 작업하던 문서에 넣어요."}
+   {t:"익숙한 편집 화면",d:"레이어, 마스크, 선택, 브러시, 펜이 쓰던 자리에 있어요. 단축키도 대부분 그대로예요."},
+   {t:"썸네일 도구가 처음부터",d:"배경 효과, 글자 꾸미기, 글로우, 에셋이 옆 패널에 들어 있어요. 따로 설치할 게 없어요."},
+   {t:"3D 글자도 바로",d:"3D 창에서 만들고 렌더해서 작업하던 문서에 넣어요."}
   ]
- },
- effects:{
-  title:"필터 한 번이면",
-  desc:"같은 그림에 필터를 하나씩만 걸었어요. 눌러서 비교해 보세요."
  },
  download:{
   title:"설치",
@@ -56,90 +46,56 @@ window.TEXT={
 <!-- ↑↑↑ 여기까지 ↑↑↑ -->
 
 <style>
-:root{color-scheme:dark;--bg:#080808;--card:#0e0e0e;--line:#222;--line2:#2f2f2f;--mut:#b8b8b8;--dim:#8c8c8c;--lime:#b6f02c;--lime2:#d2ff3a}
+:root{color-scheme:dark;--bg:#080808;--line:#222;--mut:#b8b8b8;--dim:#8c8c8c;--lime:#b6f02c;--lime2:#d2ff3a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--bg);color:#fff;font:17px/1.7 "IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,figure,ol{margin:0}a{color:inherit}img{max-width:100%;display:block}
-h1{font-size:clamp(36px,5.6vw,68px);line-height:1.08;letter-spacing:-.04em;font-weight:700}
-h2{font-size:clamp(26px,3.4vw,42px);line-height:1.2;letter-spacing:-.03em}
-h3{font-size:18px;line-height:1.45;font-weight:700}
-em{font-style:normal;background:linear-gradient(100deg,var(--lime2),#8fee3a 55%,#12cf9a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.w{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4.5vw,48px)}
-section{padding:clamp(64px,9vw,120px) 0}
-p{color:var(--mut)}.small{font-size:14px;color:var(--dim)}
-.head{max-width:640px;margin:0 auto clamp(36px,5vw,56px);text-align:center}
-.head p{margin-top:14px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:#fff;font:16px/1.7 "IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,ul{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1080px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
+.w.narrow{max-width:600px}
 :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:12px;background:var(--lime);color:#0a0a0a;font-weight:700;font-size:16px;text-decoration:none;transition:background .18s,transform .18s}
-.btn:hover{background:var(--lime2);transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:#fff;border:1px solid var(--line2)}
-.btn.ghost:hover{background:#111;border-color:#666;transform:none}
-.btn[aria-disabled=true]{background:#1d1d1d;color:#8a8a8a;cursor:default;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 26px;border-radius:10px;background:var(--lime);color:#0a0a0a;font-weight:700;font-size:15px;text-decoration:none;transition:background .18s}
+.btn:hover{background:var(--lime2)}
+.btn[aria-disabled=true]{background:#1d1d1d;color:#8a8a8a;cursor:default}
 
 .nav{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .w{display:flex;align-items:center;gap:12px 24px;min-height:66px}
-.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:700;font-size:17px;text-decoration:none}
-.brand img{width:28px}
-.lk{display:flex;gap:24px}
-.lk a{text-decoration:none;color:var(--mut);font-size:15px}
+.nav .w{display:flex;align-items:center;gap:22px;min-height:60px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16px;text-decoration:none}
+.brand img{width:24px}
+.lk{display:flex;gap:18px}
+.lk a{text-decoration:none;color:var(--mut);font-size:14px}
 .lk a:hover{color:#fff}
-.nav .btn{min-height:40px;padding:0 18px;font-size:14px;border-radius:10px}
 
-.hero{padding-top:clamp(56px,9vw,120px);padding-bottom:0;text-align:center}
-.name{font-size:clamp(56px,10vw,124px);line-height:1;font-weight:200;letter-spacing:-.05em}
-.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(28px,3vw,40px)}
-.stage{position:relative;margin-top:clamp(40px,6vw,72px);isolation:isolate}
-.stage::before{content:"";position:absolute;inset:-8% -5% 0;background:radial-gradient(50% 62% at 50% 24%,rgba(182,240,44,.17),transparent 72%);z-index:-1;pointer-events:none}
-.shot{overflow:hidden;border:1px solid #2b2b2b;border-radius:16px;background:#101010;box-shadow:0 34px 90px -34px #000}
-.shot img{width:100%;height:auto}
+.hero{padding:clamp(64px,11vh,120px) 0 clamp(40px,6vh,64px);text-align:center}
+.name{font-size:clamp(28px,3vw,40px);line-height:1;font-weight:200;letter-spacing:-.02em}
+.cta{margin-top:26px}
 
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,2.4vw,30px)}
-.card .n{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--lime)}
-.card h3{margin:14px 0 8px;font-size:19px}
-.card p{font-size:15px}
+section{padding:clamp(32px,5vw,56px) 0}
+h2{font-size:17px;font-weight:700;letter-spacing:.02em;color:#fff;margin-bottom:8px}
+.list,.steps{list-style:none;padding:0}
+.list li,.steps li{padding:18px 0;border-top:1px solid var(--line)}
+.list h3,.steps h3{font-size:16px;font-weight:700;line-height:1.45}
+.list p,.steps p{font-size:15px;color:var(--mut);margin-top:2px}
+.steps{counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 12px}
+.steps li::before{content:counter(s);grid-row:span 2;font-size:14px;font-weight:700;color:var(--lime);line-height:1.9}
+#download .btn{margin-top:20px}
+#download .note{font-size:13px;color:var(--dim);margin-bottom:6px}
 
-.rows{margin-top:clamp(32px,5vw,64px);display:grid;gap:clamp(32px,5vw,64px)}
-.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center}
-.row:nth-child(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.row:nth-child(even)>div{order:2}
-.row h3{font-size:clamp(21px,2.2vw,28px);letter-spacing:-.02em}
-.row p{margin-top:10px;font-size:16px}
-.row img{width:100%;border-radius:12px;border:1px solid var(--line)}
-
-.fx{background:#0b0b0b;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.fx .head{margin-bottom:32px}
-.big{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line2);background:#101010}
-.pick{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
-.pick button{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:#0f0f0f;color:#ddd;font:inherit;font-size:14px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
-.pick button:hover{border-color:#777;color:#fff}
-.pick button[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#0a0a0a;font-weight:700}
-
-.ins{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
-.ins .btn{margin:24px 0 12px}
-ol{list-style:none;padding:0;counter-reset:s;display:grid;gap:10px}
-ol li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 16px;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
-ol li::before{content:counter(s);grid-row:span 2;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid var(--line2);border-radius:50%;font-size:14px;font-weight:700;color:var(--lime)}
-ol p{font-size:15px}
-
-footer{border-top:1px solid var(--line);padding:40px 0 64px;font-size:14px;color:var(--dim)}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:flex-start}
-.fb{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
-.fb img{width:24px}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:14px;color:var(--dim)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 32px;align-items:flex-start}
+.fb{display:flex;align-items:center;gap:9px;color:#fff;font-weight:700}
+.fb img{width:22px}
 footer a{display:inline-block;padding:6px 14px 6px 0}
 details{max-width:420px}
 summary{cursor:pointer;min-height:32px;color:var(--mut)}
 details p{font-size:13px;color:var(--dim);margin:6px 0 2px}
-@media(max-width:900px){.cards,.row,.row:nth-child(even),.ins{grid-template-columns:minmax(0,1fr)}.row:nth-child(even)>div{order:0}}
-@media(max-width:640px){.lk{display:none}.nav .btn{min-height:38px;padding:0 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style></head><body>
 
 <nav class="nav"><div class="w">
  <a class="brand" href="#top"><img src="img/app/icon.svg" alt=""><span data-name></span></a>
- <div class="lk"><a href="#features" data-t="nav.features"></a><a href="#effects" data-t="nav.effects"></a><a href="#download" data-t="nav.download"></a></div>
- <a class="btn" data-dl></a>
+ <div class="lk"><a href="#download" data-t="nav.download"></a><a href="#features" data-t="nav.features"></a></div>
 </div></nav>
 
 <main id="top">
@@ -148,36 +104,26 @@ details p{font-size:13px;color:var(--dim);margin:6px 0 2px}
   <h1 class="name" data-name></h1>
   <div class="cta"><a class="btn" data-dl></a></div>
  </div>
- <div class="w"><div class="stage"><figure class="shot"><img src="img/app/main.webp" width="1440" height="789" alt="썸네일을 편집하는 앱 화면"></figure></div></div>
 </section>
 
-<section id="features"><div class="w">
- <div class="head"><h2 data-t="features.title"></h2><p data-t="features.desc"></p></div>
- <div class="cards">
-  <div class="card"><span class="n" data-t="features.cards.0.n"></span><h3 data-t="features.cards.0.t"></h3><p data-t="features.cards.0.d"></p></div>
-  <div class="card"><span class="n" data-t="features.cards.1.n"></span><h3 data-t="features.cards.1.t"></h3><p data-t="features.cards.1.d"></p></div>
-  <div class="card"><span class="n" data-t="features.cards.2.n"></span><h3 data-t="features.cards.2.t"></h3><p data-t="features.cards.2.d"></p></div>
- </div>
- <div class="rows">
-  <div class="row"><div><h3 data-t="features.rows.0.t"></h3><p data-t="features.rows.0.d"></p></div><img src="img/app/edit.webp" alt="레이어 패널과 도구 막대" loading="lazy"></div>
-  <div class="row"><div><h3 data-t="features.rows.1.t"></h3><p data-t="features.rows.1.d"></p></div><img src="img/app/thumb.webp" alt="썸네일 도구 패널" loading="lazy"></div>
-  <div class="row"><div><h3 data-t="features.rows.2.t"></h3><p data-t="features.rows.2.d"></p></div><img src="img/3d_cycles.webp" alt="3D로 렌더한 그림" loading="lazy"></div>
- </div>
+<section id="features"><div class="w narrow">
+ <h2 data-t="features.title"></h2>
+ <ul class="list">
+  <li><h3 data-t="features.rows.0.t"></h3><p data-t="features.rows.0.d"></p></li>
+  <li><h3 data-t="features.rows.1.t"></h3><p data-t="features.rows.1.d"></p></li>
+  <li><h3 data-t="features.rows.2.t"></h3><p data-t="features.rows.2.d"></p></li>
+ </ul>
 </div></section>
 
-<section class="fx" id="effects"><div class="w">
- <div class="head"><h2 data-t="effects.title"></h2><p data-t="effects.desc"></p></div>
- <img class="big" id="fxImg" src="img/ex_orig.webp" alt="원본">
- <div class="pick" id="fxPick"></div>
-</div></section>
-
-<section id="download"><div class="w ins">
- <div><h2 data-t="download.title"></h2><a class="btn" data-dl></a><p class="small" data-t="download.note"></p></div>
- <ol>
-  <li><div><h3 data-t="download.steps.0.t"></h3><p data-t="download.steps.0.d"></p></div></li>
-  <li><div><h3 data-t="download.steps.1.t"></h3><p data-t="download.steps.1.d"></p></div></li>
-  <li><div><h3 data-t="download.steps.2.t"></h3><p data-t="download.steps.2.d"></p></div></li>
+<section id="download"><div class="w narrow">
+ <h2 data-t="download.title"></h2>
+ <p class="note" data-t="download.note"></p>
+ <ol class="steps">
+  <li><h3 data-t="download.steps.0.t"></h3><p data-t="download.steps.0.d"></p></li>
+  <li><h3 data-t="download.steps.1.t"></h3><p data-t="download.steps.1.d"></p></li>
+  <li><h3 data-t="download.steps.2.t"></h3><p data-t="download.steps.2.d"></p></li>
  </ol>
+ <a class="btn" data-dl></a>
 </div></section>
 </main>
 
@@ -201,10 +147,6 @@ document.querySelectorAll("[data-t]").forEach(e=>{const v=get(e.dataset.t);if(v!
 document.querySelectorAll("[data-name]").forEach(e=>e.textContent=APP.name);
 document.querySelectorAll("[data-ver]").forEach(e=>e.textContent=(APP.version?APP.version+" · ":"")+"Windows 10·11");
 document.querySelectorAll("[data-dl]").forEach(e=>{if(APP.file){e.textContent="내려받기";e.href=APP.file;e.setAttribute("download","");}else{e.textContent="내려받기 준비 중";e.setAttribute("aria-disabled","true");}});
-const FX=[["orig","원본"],["look","룩 프리셋"],["split","좌우 분할 톤"],["chroma","색수차"],["slice","슬라이스 글리치"],["smear","스미어"],["shatter","유리 깨짐"],["holo","홀로그램"],["light","라이트 릭"]];
-const img=document.getElementById("fxImg"),box=document.getElementById("fxPick");
-FX.forEach(([id,name],i)=>{const b=document.createElement("button");b.type="button";b.textContent=name;b.setAttribute("aria-pressed",i===0);
- b.addEventListener("click",()=>{img.src="img/ex_"+id+".webp";img.alt=name;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));});box.append(b);});
 }
 </script>
 </body></html>
