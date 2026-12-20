@@ -4,62 +4,6 @@
 <script>/* 예전 플러그인 안의 도움말이 여는 주소(#guide 등)는 이전 플러그인 페이지로 */
 if(/^#(guide|thumb|filters|tabs|d3d|mac|faq|install)$/.test(location.hash))location.replace("plugin.html"+location.hash);</script>
 <title>PhotoGFX</title>
-<meta name="description" content="PhotoGFX, 썸네일을 만드는 사진 편집 앱">
-<link rel="icon" href="img/app/icon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400&display=swap" rel="stylesheet">
-<style>
-:root{--lime:#b6f02c;--lime2:#d2ff3a}
-*{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:#000;color:#fff;font-family:Outfit,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.page{position:relative;min-height:100vh;min-height:100svh;overflow:hidden}
-
-/* 모서리 초록빛 */
-.page::before,.page::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
-.page::before{width:82vw;height:82vw;right:-38vw;top:-48vw;background:radial-gradient(closest-side,rgba(182,240,44,.20),rgba(182,240,44,.06) 55%,transparent 100%)}
-.page::after{width:78vw;height:78vw;left:-42vw;bottom:-46vw;background:radial-gradient(closest-side,rgba(182,240,44,.17),rgba(182,240,44,.05) 55%,transparent 100%)}
-
-/* 구석 아이콘 */
-.corner{position:absolute;top:clamp(16px,2vw,36px);left:clamp(16px,2vw,36px);z-index:2;display:inline-flex;line-height:0;border-radius:clamp(6px,.6vw,10px)}
-.corner img{width:clamp(28px,2.1vw,40px);height:auto;display:block}
-.corner:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
-
-/* 가운데 이름 세 줄 */
-.mark{position:absolute;left:24.4vw;top:44.6%;transform:translateY(-50%);margin:0;z-index:1}
-.mark span{display:block;font-weight:200;font-size:clamp(34px,4.95vw,96px);line-height:.91;letter-spacing:.005em;white-space:nowrap;color:transparent;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.mark .l1{background-image:linear-gradient(90deg,#a6dc24 0%,#b6f02c 44%,#c8f23a 66%,#e9ffb0 84%,#fff 96%)}
-.mark .l2{background-image:linear-gradient(90deg,#a6dc24 0%,#b6f02c 46%,#c4f034 60%,#e2ff90 70%,#c6f238 77%,#93b021 86%,#50621a 95%,#3a4710 100%)}
-.mark .l3{background-image:linear-gradient(90deg,#b6f02c 0%,#d6f870 8%,#fff 16%,#fff 40%,#d4f7a8 52%,#b6f02c 64%,#93b021 78%,#55681a 90%,#2f3a0c 100%)}
-
-/* 아래 메뉴 */
-.links{position:absolute;left:59.4vw;bottom:clamp(18px,3vh,40px);display:flex;align-items:baseline;gap:clamp(24px,6.9vw,132px);z-index:1}
-.links a{color:#fff;text-decoration:none;font-weight:300;font-size:clamp(18px,1.78vw,34px);line-height:1.2;letter-spacing:-.01em;padding:6px 0;transition:opacity .15s}
-.links a em{font-style:normal;color:var(--lime)}
-.links a:hover{opacity:.75}
-.links a:focus-visible{outline:2px solid var(--lime);outline-offset:6px;border-radius:4px}
-
-@media(max-width:720px){
- .mark{left:8vw;top:42%}
- .mark span{font-size:clamp(34px,9.5vw,60px)}
- .links{left:auto;right:8vw;bottom:clamp(26px,5vh,48px);gap:26px}
- .links a{font-size:18px}
-}
-@media(prefers-reduced-motion:reduce){.links a{transition:none}}
-</style></head><body>
-
-<main class="page" id="top">
- <a class="corner" href="#top" aria-label="PhotoGFX"><img src="img/app/icon.svg" alt=""></a>
- <h1 class="mark" aria-label="PhotoGFX"><span class="l1" aria-hidden="true">PHOTOGFX</span><span class="l2" aria-hidden="true">PHOTOGFX</span><span class="l3" aria-hidden="true">PHOTOGFX</span></h1>
- <nav class="links" aria-label="메뉴">
-  <a href="#" data-link="info"><span>in</span><em>fo.</em></a>
-  <a href="#" data-link="downloads"><span>downloads</span><em>.</em></a>
- </nav>
-</main>
-
-<script>
-/* 메뉴 주소: 바뀌면 여기만 고치면 돼요. 비워 두면 "#" 그대로예요. */
-const LINKS={info:"plugin.html",downloads:""};
-document.querySelectorAll("[data-link]").forEach(a=>{const u=LINKS[a.dataset.link];if(u)a.href=u;});
-</script>
+<style>body{margin:0;background:#080808}</style>
+</head><body>
 </body></html>
